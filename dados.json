@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T03:00+00:00",
+ "atualizado": "2026-12-03T04:00+00:00",
  "rodada": 164,
  "dolar": 5.09,
  "categorias": [
@@ -69,10 +69,10 @@
      "brl": 2825,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+11%C2%AA+Gera%C3%A7%C3%A3o+2025+256GB+11%22",
      "br": {
-      "preco": 5898.4,
+      "preco": 5780.43,
       "titulo": "iPad 11ª Geração Apple A16 256GB 11\" iPadOS 18",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-11-geracao-256gb-6-gb-11-ipados-12-mp-filma-em-4k",
-      "economia": 0.52
+      "economia": 0.51
      }
     },
     {
@@ -160,10 +160,10 @@
      "brl": 3716,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+11%C2%AA+Gera%C3%A7%C3%A3o+2025+256GB+11%22+5G",
      "br": {
-      "preco": 5898.4,
+      "preco": 5780.43,
       "titulo": "iPad 11ª Geração Apple A16 256GB 11\" iPadOS 18",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-11-geracao-256gb-6-gb-11-ipados-12-mp-filma-em-4k",
-      "economia": 0.37
+      "economia": 0.36
      }
     },
     {
@@ -267,10 +267,10 @@
      "brl": 5085,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+Pro+2024+256GB+11%22+5G",
      "br": {
-      "preco": 12593.69,
+      "preco": 11819.44,
       "titulo": "iPad Pro Apple M5 256GB 11\" iPadOS",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-pro-256gb-12-gb-11-12-mp",
-      "economia": 0.6
+      "economia": 0.57
      }
     },
     {
@@ -700,8 +700,8 @@
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-a7-dual-chip-64gb-4g-global_70376/",
      "br": {
       "preco": 800.0,
-      "titulo": "Smartphone Xiaomi Redmi A5 Global 64GB 3GB RAM Dual SIM Tela 6.88 Azul",
-      "link": "https://www.zoom.com.br/lead?oid=1486148931",
+      "titulo": "Smartphone Redmi A5 Global 64GB 3GB RAM Dual SIM Tela 6.88 Dourado - X",
+      "link": "https://www.zoom.com.br/lead?oid=1486143361",
       "economia": 0.35
      }
     },
@@ -1087,8 +1087,8 @@
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-poco-m7-dual-chip-128gb-4g-global_63321/",
      "br": {
       "preco": 1088.1,
-      "titulo": "Xiaomi Poco C71 4G 128GB 4GB RAM Dual Sim Versão Global, 128GB, Preto",
-      "link": "https://www.zoom.com.br/lead?oid=1576575549",
+      "titulo": "Xiaomi Poco C71 4G 128GB 4GB RAM Dual Sim Versão Global, 128GB, Azul",
+      "link": "https://www.zoom.com.br/lead?oid=1573516776",
       "economia": 0.25
      }
     },
@@ -1102,8 +1102,8 @@
      "link": "https://www.comprasparaguai.com.br/celular-realme-c71-rmx5303-dual-chip-256gb-4g-ram-8gb_62656/",
      "br": {
       "preco": 1218.6,
-      "titulo": "Realme C71 5G: Smartphone 256GB Armazenamento, 8GB RAM e Câmera 32MP D",
-      "link": "https://www.zoom.com.br/lead?oid=1573932734",
+      "titulo": "Smartphone Realme C71 5G 256GB 8GB RAM Câmera AI Desbloqueado Android ",
+      "link": "https://www.zoom.com.br/lead?oid=1582625422",
       "economia": 0.31
      }
     },
@@ -1241,10 +1241,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a36-sm-a366e-dual-chip-128gb-5g-ram-6gb_59897/",
      "br": {
-      "preco": 1457.76,
+      "preco": 1606.5,
       "titulo": "Celular Samsung Galaxy A36 5G SM-A366E 128GB 6 GB",
       "link": "https://www.zoom.com.br/celular/celular-samsung-galaxy-a36-5g-128gb-6-gb",
-      "economia": 0.54
+      "economia": 0.58
      }
     },
     {
@@ -1418,10 +1418,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a36-sm-a366e-dual-chip-256gb-5g_59252/",
      "br": {
-      "preco": 1457.76,
+      "preco": 1606.5,
       "titulo": "Celular Samsung Galaxy A36 5G SM-A366E 128GB 6 GB",
       "link": "https://www.zoom.com.br/celular/celular-samsung-galaxy-a36-5g-128gb-6-gb",
-      "economia": 0.07
+      "economia": 0.16
      }
     },
     {
@@ -1538,10 +1538,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a57-sm-a576b-dual-chip-256gb-5g_67684/",
      "br": {
-      "preco": 3732.59,
+      "preco": 3543.59,
       "titulo": "Celular Samsung Galaxy A57 5G 256GB SM-A576B/DS - SM-A576BZACZTO Cinza",
-      "link": "https://www.zoom.com.br/lead?oid=1583089045",
-      "economia": 0.47
+      "link": "https://www.zoom.com.br/lead?oid=1582384615",
+      "economia": 0.44
      }
     },
     {
@@ -1946,7 +1946,7 @@
      "br": {
       "preco": 413.91,
       "titulo": "Smartwatch Mibro Lite 3 XPAW020 com Bluetooth 5.3, Tela Amoled 1,3, Ca",
-      "link": "https://www.zoom.com.br/lead?oid=1428182131",
+      "link": "https://www.zoom.com.br/lead?oid=1428183116",
       "economia": 0.61
      }
     },
@@ -1959,10 +1959,10 @@
      "brl": 168,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Redmi+Watch+6+Active",
      "br": {
-      "preco": 239.99,
+      "preco": 301.41,
       "titulo": "Smartwatch Xiaomi Redmi Watch 5 Active",
       "link": "https://www.zoom.com.br/smartwatch/smartwatch-xiaomi-redmi-watch-5-active-alexa-e-chamada-prata",
-      "economia": 0.3
+      "economia": 0.44
      }
     },
     {
@@ -2273,10 +2273,10 @@
      "brl": 585,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Watch+2+M2320W1",
      "br": {
-      "preco": 882.38,
+      "preco": 1047.11,
       "titulo": "Xiaomi Watch 2 M2320W1 Preto  Versão Global",
-      "link": "https://www.zoom.com.br/lead?oid=1578788486",
-      "economia": 0.34
+      "link": "https://www.zoom.com.br/lead?oid=1582780775",
+      "economia": 0.44
      }
     },
     {
@@ -2291,10 +2291,10 @@
      "brl": 616,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Active+Max+A2557",
      "br": {
-      "preco": 922.86,
+      "preco": 985.51,
       "titulo": "Amazfit Active Max A2557 Relógio Inteligente Original - Xiaomi Amazfit",
-      "link": "https://www.zoom.com.br/lead?oid=1578788459",
-      "economia": 0.33
+      "link": "https://www.zoom.com.br/lead?oid=1582894937",
+      "economia": 0.37
      }
     },
     {
@@ -2389,10 +2389,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/notebook-asus-vivobook-go-e510ka-ej1150w-intel-celeron-11ghz-memoria-4gb-emmc-128gb-156-windows-11_64292/",
      "br": {
-      "preco": 2279.05,
-      "titulo": "Notebook Asus Vivobook Go 15 Intel Celeron Dual Core N4500 15,6\" 4GB SSD 128GB Windows 11 E510KA-BR808WS",
-      "link": "https://www.zoom.com.br/notebook/notebook-asus-vivobook-go-e510ka-br808ws-intel-celeron-dual-core-n4500-15-6-4gb-ssd-128-gb-windows-11",
-      "economia": 0.46
+      "preco": 2105.19,
+      "titulo": "Notebook ASUS Vivobook Go 15 E510KA Intel Celeron N4500 4GB RAM 128GB Tela NanoEdge 15,6\" bordas superfinas, Star Black - BR1375WS",
+      "link": "https://www.zoom.com.br/lead?oid=1577660779",
+      "economia": 0.42
      }
     },
     {
@@ -2419,10 +2419,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/notebook-asus-vivobook-go-15-e510ka-bq1203w-intel-celeron-11ghz-memoria-4gb-emmc-128gb-156-windows-11_69859/",
      "br": {
-      "preco": 2279.05,
-      "titulo": "Notebook Asus Vivobook Go 15 Intel Celeron Dual Core N4500 15,6\" 4GB SSD 128GB Windows 11 E510KA-BR808WS",
-      "link": "https://www.zoom.com.br/notebook/notebook-asus-vivobook-go-e510ka-br808ws-intel-celeron-dual-core-n4500-15-6-4gb-ssd-128-gb-windows-11",
-      "economia": 0.45
+      "preco": 2105.19,
+      "titulo": "Notebook ASUS Vivobook Go 15 E510KA Intel Celeron N4500 4GB RAM 128GB Tela NanoEdge 15,6\" bordas superfinas, Star Black - BR1375WS",
+      "link": "https://www.zoom.com.br/lead?oid=1577660779",
+      "economia": 0.41
      }
     },
     {
@@ -2434,10 +2434,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/notebook-asus-vivobook-go-15-e510ka-bq1202w-intel-celeron-11ghz-memoria-4gb-emmc-128gb-156-windows-11_66832/",
      "br": {
-      "preco": 2279.05,
-      "titulo": "Notebook Asus Vivobook Go 15 Intel Celeron Dual Core N4500 15,6\" 4GB SSD 128GB Windows 11 E510KA-BR808WS",
-      "link": "https://www.zoom.com.br/notebook/notebook-asus-vivobook-go-e510ka-br808ws-intel-celeron-dual-core-n4500-15-6-4gb-ssd-128-gb-windows-11",
-      "economia": 0.44
+      "preco": 2105.19,
+      "titulo": "Notebook ASUS Vivobook Go 15 E510KA Intel Celeron N4500 4GB RAM 128GB Tela NanoEdge 15,6\" bordas superfinas, Star Black - BR1375WS",
+      "link": "https://www.zoom.com.br/lead?oid=1577660779",
+      "economia": 0.39
      }
     },
     {
@@ -2467,10 +2467,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/notebook-asus-vivobook-go-15-e1504ta-bq027w-intel-n150-36ghz-memoria-8gb-ufs-128gb-156-windows-11_71104/",
      "br": {
-      "preco": 2249.1,
+      "preco": 2699.1,
       "titulo": "Notebook ASUS Vivobook Go 15 E1504TA-BQ243WS Intel N150 4GB RAM 128GB ",
       "link": "https://www.zoom.com.br/lead?oid=1582867913",
-      "economia": 0.28
+      "economia": 0.4
      }
     },
     {
@@ -2924,10 +2924,10 @@
      "brl": 770,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Redmi+Pad+2+128GB+9.7%22",
      "br": {
-      "preco": 1400.0,
+      "preco": 1329.9,
       "titulo": "Tablet Xiaomi Redmi Pad 2 128GB 4 GB 11\" 8 MP",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-xiaomi-redmi-pad-2-128gb-11-android-8-mp-filma-em-full-hd",
-      "economia": 0.45
+      "economia": 0.42
      }
     },
     {
@@ -3050,7 +3050,7 @@
      "brl": 1395,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Redmi+Pad+2+Pro+256GB+12.1%22",
      "br": {
-      "preco": 2132.75,
+      "preco": 2146.05,
       "titulo": "Tablet Xiaomi Redmi Pad 2 Pro Wi-Fi 256GB",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-xiaomi-redmi-pad-2-pro-256gb-8-gb-12-1-8-mp",
       "economia": 0.35
@@ -3088,10 +3088,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/carregador-xiaomi-power-bank-pb1033mi-10000mah_61621/",
      "br": {
-      "preco": 64.04,
-      "titulo": "Carregador Rápido Slim Power Bank 10000mAh - Desempenho de Alta Potênc",
-      "link": "https://www.zoom.com.br/lead?oid=1370996375",
-      "economia": -0.44
+      "preco": 93.2,
+      "titulo": "Carregador Portátil 1HORA Power Bank 10000mAh GAR148N, 10000mah, Preto",
+      "link": "https://www.zoom.com.br/lead?oid=1528547132",
+      "economia": 0.01
      }
     },
     {
@@ -3103,10 +3103,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/carregador-xiaomi-ultra-slim-power-bank-pb0520mi-5000mah_61619/",
      "br": {
-      "preco": 189.91,
+      "preco": 179.91,
       "titulo": "Carregador Power BANK ULTRA 5000MAH 15W de Potência PB307 Preto OEX",
       "link": "https://www.zoom.com.br/lead?oid=1561908360",
-      "economia": 0.52
+      "economia": 0.49
      }
     },
     {
@@ -3143,8 +3143,8 @@
      "link": "https://www.comprasparaguai.com.br/carregador-xiaomi-mi-power-bank-20000mah_22475/",
      "br": {
       "preco": 126.05,
-      "titulo": "Carregador Portatil Power Bank 20000mah - Gold",
-      "link": "https://www.zoom.com.br/lead?oid=1484515172",
+      "titulo": "Carregador Portatil Power Bank 20000mah - Rhos",
+      "link": "https://www.zoom.com.br/lead?oid=1484494425",
       "economia": -0.01
      }
     },
@@ -3309,10 +3309,10 @@
      "brl": 265,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Teclado+Logitech+Pop+Icon+Combo+Bluetooth+Com+Mouse",
      "br": {
-      "preco": 360.0,
-      "titulo": "Combo Teclado e Mouse sem fio Logitech POP Icon com Teclas e Botões Personalizáveis, Clique Silencioso, Easy-Switch para até 3 dispositivos e Conexão Bluetooth - Grafite",
-      "link": "https://www.zoom.com.br/lead?oid=1454840972",
-      "economia": 0.26
+      "preco": 397.37,
+      "titulo": "Teclado e Mouse Pop Icon Sem Fio Silencioso Easy-Switch Logitech",
+      "link": "https://www.zoom.com.br/lead?oid=1563261537",
+      "economia": 0.33
      }
     }
    ]
