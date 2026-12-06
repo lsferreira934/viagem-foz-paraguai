@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T06:00+00:00",
+ "atualizado": "2026-12-06T07:00+00:00",
  "rodada": 164,
  "dolar": 5.09,
  "categorias": [
@@ -700,8 +700,8 @@
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-a7-dual-chip-64gb-4g-global_70376/",
      "br": {
       "preco": 800.0,
-      "titulo": "Smartphone Xiaomi Redmi A5 Global 64GB 3GB RAM Dual SIM Tela 6.88 Azul",
-      "link": "https://www.zoom.com.br/lead?oid=1486148931",
+      "titulo": "Smartphone Redmi A5 Global 64GB 3GB RAM Dual SIM Tela 6.88 Dourado - X",
+      "link": "https://www.zoom.com.br/lead?oid=1486143361",
       "economia": 0.35
      }
     },
@@ -836,7 +836,7 @@
      "br": {
       "preco": 1169.99,
       "titulo": "Smartphone realme P4 Lite 128GB 4GB Ram, Dual Sim, Bateria Titan 6600m",
-      "link": "https://www.zoom.com.br/lead?oid=1583773122",
+      "link": "https://www.zoom.com.br/lead?oid=1583773244",
       "economia": 0.46
      }
     },
@@ -879,10 +879,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-infinix-hot-60i-dual-chip-256gb-4g-ram-4gb_62209/",
      "br": {
-      "preco": 1433.51,
-      "titulo": "Celular Smartphone Infinix Hot 70 256GB, 4GB RAM, Tela 6,78 Polegadas ",
-      "link": "https://www.zoom.com.br/lead?oid=1581328047",
-      "economia": 0.53
+      "preco": 2799.9,
+      "titulo": "Celular Infinix Hot 50i 256GB 4 GB",
+      "link": "https://www.zoom.com.br/celular/smartphone-infinix-hot-50i-256gb-8gb-ram-preto",
+      "economia": 0.76
      }
     },
     {
@@ -1071,10 +1071,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-15c-dual-chip-256gb-4g-ram-8gb-global_62836/",
      "br": {
-      "preco": 1349.99,
-      "titulo": "Xiaomi Redmi 15C 256GB 8GB, 256GB, Verde",
-      "link": "https://www.zoom.com.br/lead?oid=1571828067",
-      "economia": 0.4
+      "preco": 1332.0,
+      "titulo": "Redmi 15C Dual SIM de 256GB 8GB RAM Preto - Xiaomi, 256GB, Preto",
+      "link": "https://www.zoom.com.br/lead?oid=1562788989",
+      "economia": 0.39
      }
     },
     {
@@ -1818,10 +1818,10 @@
      "brl": 92,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Haylou+Iron+Neo",
      "br": {
-      "preco": 233.98,
-      "titulo": "Haylou Smart Watch IRON NEO Smartwatch 1.95 \"Display 3ATM Smartwatches",
-      "link": "https://www.zoom.com.br/lead?oid=1562627979",
-      "economia": 0.61
+      "preco": 232.3,
+      "titulo": "Relógio Smartwatch Haylou Iron Neo Tela 1,95 Bluetooth Monitor de Saúd",
+      "link": "https://www.zoom.com.br/lead?oid=1583907163",
+      "economia": 0.6
      }
     },
     {
@@ -2157,7 +2157,13 @@
       "Cellshop"
      ],
      "brl": 382,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Bip+Max+A2568"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Bip+Max+A2568",
+     "br": {
+      "preco": 921.41,
+      "titulo": "Amazfit Bip Bip Max A2568 2.07 Amoled Mapas 5atm Gps Integrado Resiste",
+      "link": "https://www.zoom.com.br/lead?oid=1583905493",
+      "economia": 0.59
+     }
     },
     {
      "titulo": "Xiaomi Amazfit Bip 6 A2435",
@@ -2295,7 +2301,13 @@
       "New Zone"
      ],
      "brl": 621,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Active+3+Premium+A2559"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Active+3+Premium+A2559",
+     "br": {
+      "preco": 1493.91,
+      "titulo": "SmartWatch Amazfit Active 3 Premium A2559 com GPS integrado, 4GB de ar",
+      "link": "https://www.zoom.com.br/lead?oid=1583888401",
+      "economia": 0.58
+     }
     },
     {
      "titulo": "Xiaomi Amazfit GTR 3 Pro A2040",
@@ -2692,10 +2704,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/notebook-asus-vivobook-go-e1504fa-bq3438w-amd-ryzen-3-24ghz-memoria-8gb-ssd-512gb-156-windows-11_71096/",
      "br": {
-      "preco": 2549.15,
-      "titulo": "Notebook Asus Vivobook Go Ryzen 5-7520U 15,6\" 8GB SSD 256GB Linux E1504FA-NJ731",
-      "link": "https://www.zoom.com.br/notebook/notebook-asus-vivobook-go-e1504fa-nj731-amd-ryzen-5-7520u-15-6-8gb-ssd-256-gb-linux",
-      "economia": 0.13
+      "preco": 2207.09,
+      "titulo": "Notebook ASUS Vivobook Go 15, AMD Athlon, 4 GB, 128 GB SSD, W11 Home, 15.6'' LED, Mixed Black - E1504FA-BQ5312WS",
+      "link": "https://www.zoom.com.br/lead?oid=1581864425",
+      "economia": -0.0
      }
     },
     {
