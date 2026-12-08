@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T20:00+00:00",
+ "atualizado": "2026-12-08T21:00+00:00",
  "rodada": 164,
  "dolar": 5.09,
  "categorias": [
@@ -624,10 +624,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-a5-dual-chip-64gb-4g-global_59370/",
      "br": {
-      "preco": 882.0,
-      "titulo": "Smartphone Xiaomi Redmi A5, 64GB, 3GB RAM Verde, 64GB, Verde",
-      "link": "https://www.zoom.com.br/lead?oid=1527801517",
-      "economia": 0.43
+      "preco": 819.0,
+      "titulo": "Smartphone Xiaomi Redmi A5, 64GB, 3GB RAM,4G, PRETO, 64GB, Preto",
+      "link": "https://www.zoom.com.br/lead?oid=1527699750",
+      "economia": 0.38
      }
     },
     {
@@ -804,10 +804,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-a5-dual-chip-128gb-4g-global_59371/",
      "br": {
-      "preco": 879.12,
+      "preco": 899.3,
       "titulo": "Celular Xiaomi Redmi A5 128GB 4 GB",
       "link": "https://www.zoom.com.br/celular/celular-xiaomi-redmi-a5-128gb-4-gb",
-      "economia": 0.31
+      "economia": 0.32
      }
     },
     {
@@ -836,7 +836,7 @@
      "br": {
       "preco": 1169.99,
       "titulo": "Smartphone realme P4 Lite 128GB 4GB Ram, Dual Sim, Bateria Titan 6600m",
-      "link": "https://www.zoom.com.br/lead?oid=1583773122",
+      "link": "https://www.zoom.com.br/lead?oid=1583773244",
       "economia": 0.46
      }
     },
@@ -905,7 +905,7 @@
      "br": {
       "preco": 985.5,
       "titulo": "Smartphone Celular Infinix Smart 20 4G 128GB de Armazenamento 4GB de R",
-      "link": "https://www.zoom.com.br/lead?oid=1583773846",
+      "link": "https://www.zoom.com.br/lead?oid=1583774130",
       "economia": 0.3
      }
     },
@@ -987,10 +987,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-poco-c81-pro-dual-chip-256gb-4g-global_68496/",
      "br": {
-      "preco": 1228.46,
-      "titulo": "Smartphone Xiaomi Poco C81 Pro 256GB Bateria 6000mAh Tela 120Hz Unisoc",
-      "link": "https://www.zoom.com.br/lead?oid=1581905608",
-      "economia": 0.38
+      "preco": 1255.5,
+      "titulo": "Smartphone Xiaomi Poco C81 Pro 256GB, 4GB RAM, 4G, Tela 6,9, 256GB, Ve",
+      "link": "https://www.zoom.com.br/lead?oid=1580045997",
+      "economia": 0.4
      }
     },
     {
@@ -1101,10 +1101,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-c71-rmx5303-dual-chip-256gb-4g-ram-8gb_62656/",
      "br": {
-      "preco": 1499.99,
-      "titulo": "Realme C71 Smartphone 8GB 256GB ROM Dual SIM, 256GB, Branco",
-      "link": "https://www.zoom.com.br/lead?oid=1563370629",
-      "economia": 0.44
+      "preco": 1308.6,
+      "titulo": "Smartphone Realme C71 5G 256GB 8GB RAM Câmera AI Desbloqueado Android ",
+      "link": "https://www.zoom.com.br/lead?oid=1582625422",
+      "economia": 0.36
      }
     },
     {
@@ -1461,7 +1461,13 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a37-sm-a376b-dual-chip-256gb-5g_67691/"
+     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a37-sm-a376b-dual-chip-256gb-5g_67691/",
+     "br": {
+      "preco": 4283.99,
+      "titulo": "Celular Samsung Galaxy A37 256GB Preto - 5G + Samsung Galaxy Watch9 Sm",
+      "link": "https://www.zoom.com.br/lead?oid=1582578656",
+      "economia": 0.66
+     }
     },
     {
      "titulo": "Samsung Galaxy A56 SM-A566E Dual Chip 128GB 5G",
@@ -2924,10 +2930,10 @@
      "brl": 770,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Redmi+Pad+2+128GB+9.7%22",
      "br": {
-      "preco": 1315.75,
+      "preco": 1385.0,
       "titulo": "Tablet Xiaomi Redmi Pad 2 128GB 4 GB 11\" 8 MP",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-xiaomi-redmi-pad-2-128gb-11-android-8-mp-filma-em-full-hd",
-      "economia": 0.41
+      "economia": 0.44
      }
     },
     {
@@ -3195,7 +3201,7 @@
      "br": {
       "preco": 565.25,
       "titulo": "Carregador Portátil Xiaomi Ultrathin Magnetic 5000mAh 15W Power Bank U",
-      "link": "https://www.zoom.com.br/lead?oid=1583709616",
+      "link": "https://www.zoom.com.br/lead?oid=1583895432",
       "economia": 0.48
      }
     },
