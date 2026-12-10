@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T10:00+00:00",
+ "atualizado": "2026-12-10T11:00+00:00",
  "rodada": 164,
  "dolar": 5.09,
  "categorias": [
@@ -69,10 +69,10 @@
      "brl": 2825,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+11%C2%AA+Gera%C3%A7%C3%A3o+2025+256GB+11%22",
      "br": {
-      "preco": 5699.0,
+      "preco": 5498.13,
       "titulo": "iPad 11ª Geração Apple A16 256GB 11\" iPadOS 18",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-11-geracao-256gb-6-gb-11-ipados-12-mp-filma-em-4k",
-      "economia": 0.5
+      "economia": 0.49
      }
     },
     {
@@ -160,10 +160,10 @@
      "brl": 3716,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+11%C2%AA+Gera%C3%A7%C3%A3o+2025+256GB+11%22+5G",
      "br": {
-      "preco": 5699.0,
+      "preco": 5498.13,
       "titulo": "iPad 11ª Geração Apple A16 256GB 11\" iPadOS 18",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-11-geracao-256gb-6-gb-11-ipados-12-mp-filma-em-4k",
-      "economia": 0.35
+      "economia": 0.32
      }
     },
     {
@@ -948,10 +948,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-note-70-rmx5313-dual-chip-256gb-4g-ram-4gb_64286/",
      "br": {
-      "preco": 1351.67,
-      "titulo": "Smartphone Celular Realme Note 70, 256GB, 4GB RAM, Android 14, 256GB, ",
-      "link": "https://www.zoom.com.br/lead?oid=1562004120",
-      "economia": 0.45
+      "preco": 1574.5,
+      "titulo": "Smartphone Realme Note 70 Dourado 4GB RAM 256GB Android, 256GB, Dourad",
+      "link": "https://www.zoom.com.br/lead?oid=1583093860",
+      "economia": 0.53
      }
     },
     {
@@ -1071,9 +1071,9 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-15c-dual-chip-256gb-4g-ram-8gb-global_62836/",
      "br": {
-      "preco": 1349.99,
-      "titulo": "Xiaomi Redmi 15C 256GB 8GB, 256GB, Verde",
-      "link": "https://www.zoom.com.br/lead?oid=1571828067",
+      "preco": 1348.2,
+      "titulo": "Redmi 15C Dual SIM de 256GB 8GB RAM Preto - Xiaomi, 256GB, Preto",
+      "link": "https://www.zoom.com.br/lead?oid=1562788989",
       "economia": 0.4
      }
     },
@@ -1086,10 +1086,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-poco-m7-dual-chip-128gb-4g-global_63321/",
      "br": {
-      "preco": 1088.1,
-      "titulo": "Xiaomi Poco C71 4G 128GB 4GB RAM Dual Sim Versão Global, 128GB, Preto",
-      "link": "https://www.zoom.com.br/lead?oid=1576575549",
-      "economia": 0.25
+      "preco": 1280.61,
+      "titulo": "Smartphone Xiaomi Poco C85 128gb 6gb ram 4G Global Android 15 NFC Tela",
+      "link": "https://www.zoom.com.br/lead?oid=1581711286",
+      "economia": 0.36
      }
     },
     {
@@ -1241,10 +1241,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a36-sm-a366e-dual-chip-128gb-5g-ram-6gb_59897/",
      "br": {
-      "preco": 1699.0,
+      "preco": 1489.0,
       "titulo": "Celular Samsung Galaxy A36 5G SM-A366E 128GB 6 GB",
       "link": "https://www.zoom.com.br/celular/celular-samsung-galaxy-a36-5g-128gb-6-gb",
-      "economia": 0.6
+      "economia": 0.55
      }
     },
     {
@@ -1418,10 +1418,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a36-sm-a366e-dual-chip-256gb-5g_59252/",
      "br": {
-      "preco": 1699.0,
+      "preco": 1489.0,
       "titulo": "Celular Samsung Galaxy A36 5G SM-A366E 128GB 6 GB",
       "link": "https://www.zoom.com.br/celular/celular-samsung-galaxy-a36-5g-128gb-6-gb",
-      "economia": 0.21
+      "economia": 0.09
      }
     },
     {
@@ -1924,7 +1924,13 @@
       "Avanza"
      ],
      "brl": 162,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Mibro+A3+XPAW022"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Mibro+A3+XPAW022",
+     "br": {
+      "preco": 419.99,
+      "titulo": "Smartwatch Mibro A3 XPAW022 - Mocha",
+      "link": "https://www.zoom.com.br/lead?oid=1579342076",
+      "economia": 0.61
+     }
     },
     {
      "titulo": "Mibro Lite 3 XPAW020",
@@ -3195,7 +3201,7 @@
      "br": {
       "preco": 565.25,
       "titulo": "Carregador Portátil Xiaomi Ultrathin Magnetic 5000mAh 15W Power Bank U",
-      "link": "https://www.zoom.com.br/lead?oid=1583895432",
+      "link": "https://www.zoom.com.br/lead?oid=1583709616",
       "economia": 0.48
      }
     },
