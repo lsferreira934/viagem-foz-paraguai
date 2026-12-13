@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T14:00+00:00",
+ "atualizado": "2026-12-13T15:00+00:00",
  "rodada": 164,
  "dolar": 5.09,
  "categorias": [
@@ -82,7 +82,13 @@
       "Star Games"
      ],
      "brl": 2825,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+11%C2%AA+Gera%C3%A7%C3%A3o+2025+512GB+11%22"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+11%C2%AA+Gera%C3%A7%C3%A3o+2025+512GB+11%22",
+     "br": {
+      "preco": 6299.99,
+      "titulo": "iPad 11ª Geração Apple A16 512GB 11\" iPadOS 18",
+      "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-11-geracao-512gb-6-gb-11-11-12-mp",
+      "economia": 0.55
+     }
     },
     {
      "titulo": "Apple iPad 11ª Geração 2025 128GB 11\" 5G",
@@ -108,10 +114,10 @@
      "brl": 3512,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+Air+2025+256GB+11%22",
      "br": {
-      "preco": 7499.0,
-      "titulo": "iPad Air 2025 7ª Geração Apple M3 128GB 11\" iPadOS A3266",
-      "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-air-7-geracao-a3266-128gb-11-ipados",
-      "economia": 0.53
+      "preco": 8199.0,
+      "titulo": "Tablet Apple iPad Air 256GB 11\" iPadOs",
+      "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-muwc3bz-a-256gb-5g-11-ipados-12-mp-filma-em-4k",
+      "economia": 0.57
      }
     },
     {
@@ -229,13 +235,7 @@
       "Toku Importados"
      ],
      "brl": 4734,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+Air+2026+128GB+13%22",
-     "br": {
-      "preco": 7759.99,
-      "titulo": "iPad Air 2025 7ª Geração Apple M3 128GB 13\" iPadOS",
-      "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-air-7-geracao-128gb-8-gb-13-12-mp",
-      "economia": 0.39
-     }
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+Air+2026+128GB+13%22"
     },
     {
      "titulo": "Apple iPad Pro 2025 256GB 11\"",
@@ -489,7 +489,13 @@
       "Orbe Import"
      ],
      "brl": 3660,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Samsung+Galaxy+S26+SM-S942B+Dual+Chip+256GB+5G"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Samsung+Galaxy+S26+SM-S942B+Dual+Chip+256GB+5G",
+     "br": {
+      "preco": 7091.99,
+      "titulo": "Celular Galaxy Galaxy S26 Branco 256GB - 5G + Samsung Galaxy Watch9 Sm",
+      "link": "https://www.zoom.com.br/lead?oid=1582579250",
+      "economia": 0.48
+     }
     },
     {
      "titulo": "Samsung Galaxy S26+ SM-S947B Dual Chip 256GB 5G",
@@ -580,7 +586,13 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-realme-note-60x-rmx3938-dual-chip-64gb-4g_57938/"
+     "link": "https://www.comprasparaguai.com.br/celular-realme-note-60x-rmx3938-dual-chip-64gb-4g_57938/",
+     "br": {
+      "preco": 688.49,
+      "titulo": "Smartphone Realme Not 60x RMX3938 64GB 3GB RAM Dual SIM Tela 6.74\" - P",
+      "link": "https://www.zoom.com.br/lead?oid=1541753193",
+      "economia": 0.32
+     }
     },
     {
      "titulo": "Xiaomi Redmi 13C Dual Chip 256GB 4G - RAM 8GB Global",
@@ -608,7 +620,7 @@
      "br": {
       "preco": 1015.51,
       "titulo": "Smartphone Xiaomi Redmi A5 64GB, 3GB RAM, 4G, 64GB, Azul",
-      "link": "https://www.zoom.com.br/lead?oid=1563245026",
+      "link": "https://www.zoom.com.br/lead?oid=1583774036",
       "economia": 0.5
      }
     },
@@ -621,10 +633,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-a7-pro-dual-chip-64gb-4g-global_67407/",
      "br": {
-      "preco": 879.2,
-      "titulo": "Smartphone Xiaomi Redmi A7 Pro 64GB 4GB RAM Dual SIM Azul, Azul, 64GB",
-      "link": "https://www.zoom.com.br/lead?oid=1583056037",
-      "economia": 0.43
+      "preco": 901.11,
+      "titulo": "Smartphone Celular Xiaomi Redmi A7 Pro 64GB, 4GB RAM, 4G, Tela 6,52 po",
+      "link": "https://www.zoom.com.br/lead?oid=1571413914",
+      "economia": 0.44
      }
     },
     {
@@ -694,7 +706,13 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-15c-dual-chip-128gb-4g-ram-4gb-global_62835/"
+     "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-15c-dual-chip-128gb-4g-ram-4gb-global_62835/",
+     "br": {
+      "preco": 1231.19,
+      "titulo": "Xiaomi Redmi 15C 128GB 4GB RAM Performance Inteligente 2026, 128GB, Ve",
+      "link": "https://www.zoom.com.br/lead?oid=1562949054",
+      "economia": 0.56
+     }
     },
     {
      "titulo": "Xiaomi Redmi 14C Dual Chip 256GB 4G - RAM 8GB Global",
@@ -703,7 +721,13 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-14c-dual-chip-256gb-4g-ram-8gb-global_55705/"
+     "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-14c-dual-chip-256gb-4g-ram-8gb-global_55705/",
+     "br": {
+      "preco": 891.65,
+      "titulo": "Smartphone Redmii 14C Global 256GB 8GB RAM Dual SIM Tela 6.88\" - Azul",
+      "link": "https://www.zoom.com.br/lead?oid=1532540894",
+      "economia": 0.39
+     }
     },
     {
      "titulo": "Realme Note 60X RMX3938 Dual Chip 128GB 4G",
@@ -729,10 +753,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-a7-pro-dual-chip-128gb-4g-global_67536/",
      "br": {
-      "preco": 990.0,
+      "preco": 1011.6,
       "titulo": "Celular Xiaomi Redmi A7 Pro 128GB 4 GB",
       "link": "https://www.zoom.com.br/celular/celular-xiaomi-redmi-a7-pro-128gb-4-gb",
-      "economia": 0.39
+      "economia": 0.4
      }
     },
     {
@@ -787,7 +811,13 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-realme-note-70-rmx5313-dual-chip-128gb-4g_62653/"
+     "link": "https://www.comprasparaguai.com.br/celular-realme-note-70-rmx5313-dual-chip-128gb-4g_62653/",
+     "br": {
+      "preco": 1202.95,
+      "titulo": "Celular Realme Note 70 128GB 4 GB",
+      "link": "https://www.zoom.com.br/celular/celular-realme-128gb-4-gb",
+      "economia": 0.47
+     }
     },
     {
      "titulo": "Realme P4 Lite RMX5377 Dual Chip 128GB 4G",
@@ -798,10 +828,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-p4-lite-rmx5377-dual-chip-128gb-4g_69012/",
      "br": {
-      "preco": 1169.99,
+      "preco": 1279.99,
       "titulo": "Smartphone realme P4 Lite 128GB 4GB Ram, Dual Sim, Bateria Titan 6600m",
       "link": "https://www.zoom.com.br/lead?oid=1583773122",
-      "economia": 0.46
+      "economia": 0.5
      }
     },
     {
@@ -843,7 +873,7 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-infinix-hot-60i-dual-chip-256gb-4g-ram-4gb_62209/",
      "br": {
-      "preco": 1433.51,
+      "preco": 1455.51,
       "titulo": "Celular Smartphone Infinix Hot 70 256GB, 4GB RAM, Tela 6,78 Polegadas ",
       "link": "https://www.zoom.com.br/lead?oid=1581328047",
       "economia": 0.53
@@ -867,10 +897,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-infinix-smart-20-dual-chip-128gb-4g_68740/",
      "br": {
-      "preco": 985.5,
+      "preco": 1040.25,
       "titulo": "Smartphone Celular Infinix Smart 20 4G 128GB de Armazenamento 4GB de R",
       "link": "https://www.zoom.com.br/lead?oid=1583772756",
-      "economia": 0.3
+      "economia": 0.34
      }
     },
     {
@@ -912,10 +942,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-note-70-rmx5313-dual-chip-256gb-4g-ram-4gb_64286/",
      "br": {
-      "preco": 1574.5,
+      "preco": 1661.97,
       "titulo": "Smartphone Realme Note 70 Dourado 4GB RAM 256GB Android, 256GB, Dourad",
       "link": "https://www.zoom.com.br/lead?oid=1583093860",
-      "economia": 0.53
+      "economia": 0.56
      }
     },
     {
@@ -936,10 +966,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-note-80-rmx5388-dual-chip-128gb-4g_69462/",
      "br": {
-      "preco": 1162.41,
-      "titulo": "Smartphone Realme Note 80 4G 128GB 4GB Ram, 128GB, Preto",
-      "link": "https://www.zoom.com.br/lead?oid=1583771626",
-      "economia": 0.36
+      "preco": 1233.75,
+      "titulo": "Smartphone Celular Realme Note 80 4G 128GB, 4GB RAM, Preto, 128GB",
+      "link": "https://www.zoom.com.br/lead?oid=1582238379",
+      "economia": 0.4
      }
     },
     {
@@ -951,10 +981,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-poco-c81-pro-dual-chip-256gb-4g-global_68496/",
      "br": {
-      "preco": 1276.99,
-      "titulo": "Celular Xiaomi POCO C81 Pro 256GB 4GB RAM Selfie 8MP Versão Global Tel",
-      "link": "https://www.zoom.com.br/lead?oid=1583771516",
-      "economia": 0.41
+      "preco": 1344.25,
+      "titulo": "Smartphone Xiaomi Poco C81 Pro 256GB, 4GB RAM, 4G, Tela 6,9, 256GB, Pr",
+      "link": "https://www.zoom.com.br/lead?oid=1580153861",
+      "economia": 0.44
      }
     },
     {
@@ -966,10 +996,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-c100i-rmx5377-dual-chip-128gb-4g_68501/",
      "br": {
-      "preco": 1301.91,
-      "titulo": "Smartphone Realme C100i 128GB 4GB Ram Dual Sim, 128GB, Cinza",
-      "link": "https://www.zoom.com.br/lead?oid=1583774446",
-      "economia": 0.41
+      "preco": 1322.99,
+      "titulo": "Celular Realme C100i 5G RMX5377 256GB 4GB DE RAM Dual SIM NFC Tela 6.8",
+      "link": "https://www.zoom.com.br/lead?oid=1583772119",
+      "economia": 0.42
      }
     },
     {
@@ -981,9 +1011,9 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-17-dual-chip-128gb-4g-global_69600/",
      "br": {
-      "preco": 1332.0,
-      "titulo": "martphone Redemi 17 4g 128gb 4gb Ram Global - Xiaomi, 128GB, Roxo",
-      "link": "https://www.zoom.com.br/lead?oid=1583774330",
+      "preco": 1323.51,
+      "titulo": "Smartphone Celular Xiaomi Redmi 17 4G 128GB, 4RAM, Tela 6,9 polegadas,",
+      "link": "https://www.zoom.com.br/lead?oid=1583774369",
       "economia": 0.42
      }
     },
@@ -1035,10 +1065,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-15c-dual-chip-256gb-4g-ram-8gb-global_62836/",
      "br": {
-      "preco": 1349.99,
-      "titulo": "Xiaomi Redmi 15C 256GB 8GB, 256GB, Verde",
-      "link": "https://www.zoom.com.br/lead?oid=1571828067",
-      "economia": 0.4
+      "preco": 1423.57,
+      "titulo": "Xiaomi Redmi 15C 256GB 8GB RAM Desempenho Avançado 2026, 256GB, Azul",
+      "link": "https://www.zoom.com.br/lead?oid=1562949394",
+      "economia": 0.43
      }
     },
     {
@@ -1050,10 +1080,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-poco-m7-dual-chip-128gb-4g-global_63321/",
      "br": {
-      "preco": 1260.15,
+      "preco": 1355.0,
       "titulo": "Smartphone Xiaomi Poco C85 128gb 6gb ram 4G Global Android 15 NFC Tela",
       "link": "https://www.zoom.com.br/lead?oid=1581711286",
-      "economia": 0.35
+      "economia": 0.4
      }
     },
     {
@@ -1065,10 +1095,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-c71-rmx5303-dual-chip-256gb-4g-ram-8gb_62656/",
      "br": {
-      "preco": 1308.6,
+      "preco": 1381.3,
       "titulo": "Smartphone Realme C71 5G 256GB 8GB RAM Câmera AI Desbloqueado Android ",
       "link": "https://www.zoom.com.br/lead?oid=1582625422",
-      "economia": 0.36
+      "economia": 0.39
      }
     },
     {
@@ -1119,10 +1149,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-poco-c95-pro-dual-chip-128gb-5g-global_71084/",
      "br": {
-      "preco": 1459.44,
-      "titulo": "Smartphone Xiaomi POCO C95 Pro 128GB Tela 6,9 Polegadas 120Hz Bateria ",
-      "link": "https://www.zoom.com.br/lead?oid=1581974064",
-      "economia": 0.38
+      "preco": 1486.31,
+      "titulo": "Smartphone Celular Xiaomi POCO C95 Pro 128GB, 6GB RAM, Tela 6,9 polega",
+      "link": "https://www.zoom.com.br/lead?oid=1583052721",
+      "economia": 0.39
      }
     }
    ]
@@ -1404,13 +1434,7 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a26-sm-a266b-dual-chip-256gb-5g_66391/",
-     "br": {
-      "preco": 2051.13,
-      "titulo": "Celular Samsung Galaxy A26 5G SM-A266M 256GB 8 GB",
-      "link": "https://www.zoom.com.br/celular/celular-samsung-galaxy-a26-256gb",
-      "economia": 0.29
-     }
+     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a26-sm-a266b-dual-chip-256gb-5g_66391/"
     },
     {
      "titulo": "Samsung Galaxy A37 SM-A376B Dual Chip 256GB 5G",
@@ -1488,13 +1512,7 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a57-sm-a576b-dual-chip-256gb-5g_67684/",
-     "br": {
-      "preco": 4163.34,
-      "titulo": "Smartphone Samsung Galaxy A57 5G - Tela 6.7, 256GB, 8GB RAM, Dual Chip - Azul Escuro - SM-A576B/DS",
-      "link": "https://www.zoom.com.br/lead?oid=1583049644",
-      "economia": 0.52
-     }
+     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a57-sm-a576b-dual-chip-256gb-5g_67684/"
     },
     {
      "titulo": "Samsung Galaxy A56 SM-A566B Dual Chip 256GB 5G - RAM 12GB",
@@ -1762,7 +1780,13 @@
       "Toku Importados"
      ],
      "brl": 92,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Haylou+Iron+Neo"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Haylou+Iron+Neo",
+     "br": {
+      "preco": 232.3,
+      "titulo": "Relógio Smartwatch Haylou Iron Neo Tela 1,95 Bluetooth Monitor de Saúd",
+      "link": "https://www.zoom.com.br/lead?oid=1583907163",
+      "economia": 0.6
+     }
     },
     {
      "titulo": "Xiaomi Haylou Solar Pro",
@@ -1878,9 +1902,9 @@
      "brl": 163,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Mibro+Lite+3+XPAW020",
      "br": {
-      "preco": 413.91,
-      "titulo": "Smartwatch Mibro Lite 3 XPAW020 com Bluetooth 5.3, Tela Amoled 1,3, Ca",
-      "link": "https://www.zoom.com.br/lead?oid=1428182131",
+      "preco": 419.99,
+      "titulo": "Smartwatch Mibro Lite 3 XPAW020 - Dourado",
+      "link": "https://www.zoom.com.br/lead?oid=1578133247",
       "economia": 0.61
      }
     },
@@ -2072,10 +2096,10 @@
      "brl": 300,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Haylou+Watch+Hyper",
      "br": {
-      "preco": 629.08,
+      "preco": 698.98,
       "titulo": "Smartwatch Haylou Watch Hyper, GPS, Mapas Offline, Amoled 1,97, 5ATM, ",
       "link": "https://www.zoom.com.br/lead?oid=1578163704",
-      "economia": 0.52
+      "economia": 0.57
      }
     },
     {
@@ -2097,13 +2121,7 @@
       "Cellshop"
      ],
      "brl": 382,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Bip+Max+A2568",
-     "br": {
-      "preco": 899.9,
-      "titulo": "Amazfit Bip Bip Max A2568 2.07 Amoled Mapas 5atm",
-      "link": "https://www.zoom.com.br/lead?oid=1584093216",
-      "economia": 0.58
-     }
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Bip+Max+A2568"
     },
     {
      "titulo": "Xiaomi Amazfit Bip 6 A2435",
@@ -2115,7 +2133,13 @@
       "Visãovip"
      ],
      "brl": 422,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Bip+6+A2435"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Bip+6+A2435",
+     "br": {
+      "preco": 1159.99,
+      "titulo": "Smartwatch Xiaomi Amazfit Bip 6 A2435 - Stone",
+      "link": "https://www.zoom.com.br/lead?oid=1582068448",
+      "economia": 0.64
+     }
     },
     {
      "titulo": "Xiaomi Amazfit GTS 2e A2021",
@@ -2145,7 +2169,13 @@
       "Topdek Informática"
      ],
      "brl": 499,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Active+2+Square+A2440"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Active+2+Square+A2440",
+     "br": {
+      "preco": 1181.09,
+      "titulo": "Smartwatch Amazfit Active 2 Square Premium A2440 Tela AMOLED 1.75 GPS ",
+      "link": "https://www.zoom.com.br/lead?oid=1578344034",
+      "economia": 0.58
+     }
     },
     {
      "titulo": "Xiaomi Amazfit Active 2 A2437",
@@ -2211,13 +2241,7 @@
       "Mobile Zone"
      ],
      "brl": 616,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Active+Max+A2557",
-     "br": {
-      "preco": 985.51,
-      "titulo": "Amazfit Active Max A2557 Relógio Inteligente Original - Xiaomi Amazfit",
-      "link": "https://www.zoom.com.br/lead?oid=1582894937",
-      "economia": 0.37
-     }
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Active+Max+A2557"
     },
     {
      "titulo": "Xiaomi Amazfit Active 3 Premium A2559",
@@ -2241,7 +2265,13 @@
       "Visãovip"
      ],
      "brl": 636,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+GTR+3+Pro+A2040"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+GTR+3+Pro+A2040",
+     "br": {
+      "preco": 879.91,
+      "titulo": "Smartwatch Amazfit GTR 3 Pro A2040 Infinite Black GPS Original - Xiaom",
+      "link": "https://www.zoom.com.br/lead?oid=1576605087",
+      "economia": 0.28
+     }
     },
     {
      "titulo": "Xiaomi Watch S5 M2530W1",
@@ -2626,10 +2656,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/notebook-asus-vivobook-go-e1504fa-bq3438w-amd-ryzen-3-24ghz-memoria-8gb-ssd-512gb-156-windows-11_71096/",
      "br": {
-      "preco": 2207.09,
-      "titulo": "Notebook ASUS Vivobook Go 15, AMD Athlon, 4 GB, 128 GB SSD, W11 Home, 15.6'' LED, Mixed Black - E1504FA-BQ5312WS",
-      "link": "https://www.zoom.com.br/lead?oid=1581864425",
-      "economia": -0.0
+      "preco": 2609.1,
+      "titulo": "Notebook ASUS Vivobook Go 15 E1504FA-BQ5312WS AMD Athlon 4GB RAM 128GB",
+      "link": "https://www.zoom.com.br/lead?oid=1570676335",
+      "economia": 0.15
      }
     },
     {
@@ -2687,7 +2717,13 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/notebook-asus-vivobook-go-e1504ga-ws35-intel-core-i3-18ghz-memoria-8gb-ssd-256gb-156-windows-11_63120/"
+     "link": "https://www.comprasparaguai.com.br/notebook-asus-vivobook-go-e1504ga-ws35-intel-core-i3-18ghz-memoria-8gb-ssd-256gb-156-windows-11_63120/",
+     "br": {
+      "preco": 2510.19,
+      "titulo": "Notebook Asus VivoBook GO 15 Intel Core i3 N305 15,6\" 4GB SSD 256GB Linux E1504GA-NJ447",
+      "link": "https://www.zoom.com.br/notebook/notebook-asus-vivobook-go-e1504ga-nj447-intel-core-i3-n305-15-6-4gb-ssd-256-gb-linux",
+      "economia": 0.1
+     }
     },
     {
      "titulo": "Asus VivoBook Go E1504GA-NJ058W Intel Core i3 1.8GHz / Memória 8GB / SSD 512GB / 15.6\" / Windows 11",
@@ -2858,10 +2894,10 @@
      "brl": 840,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Redmi+Pad+2+128GB+11%22+-+RAM+4GB",
      "br": {
-      "preco": 1540.87,
+      "preco": 1552.31,
       "titulo": "Tablet Xiaomi Redmi Pad 2, 128GB, 4GB RAM, Tela 11 polegadas 90Hz, And",
-      "link": "https://www.zoom.com.br/lead?oid=1581724890",
-      "economia": 0.45
+      "link": "https://www.zoom.com.br/lead?oid=1581914848",
+      "economia": 0.46
      }
     },
     {
@@ -2873,10 +2909,10 @@
      "brl": 881,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Redmi+Pad+2+128GB+11%22+4G",
      "br": {
-      "preco": 1683.5,
+      "preco": 1772.88,
       "titulo": "Tablet Redmi Pad 2 128GB Tela 11 Polegadas 90Hz Bateria 9000mAh MediaT",
       "link": "https://www.zoom.com.br/lead?oid=1573985703",
-      "economia": 0.48
+      "economia": 0.5
      }
     },
     {
@@ -2912,10 +2948,10 @@
      "brl": 926,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Redmi+Pad+2+256GB+11%22+-+RAM+8GB",
      "br": {
-      "preco": 1788.3,
+      "preco": 1887.65,
       "titulo": "Tablet Xiaomi Redmi Pad 2 11 256gb 8gb Ram Wifi, Verde, 256GB",
       "link": "https://www.zoom.com.br/lead?oid=1582504655",
-      "economia": 0.48
+      "economia": 0.51
      }
     },
     {
@@ -2929,7 +2965,7 @@
      "br": {
       "preco": 1591.03,
       "titulo": "Tablet Xiaomi Redmi Pad 2 128GB, 6GB RAM, Tela 11 polegadas 90 Hz, Bat",
-      "link": "https://www.zoom.com.br/lead?oid=1583771128",
+      "link": "https://www.zoom.com.br/lead?oid=1583074474",
       "economia": 0.41
      }
     },
@@ -3050,7 +3086,13 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/carregador-xiaomi-mi-power-bank-20000mah_22475/"
+     "link": "https://www.comprasparaguai.com.br/carregador-xiaomi-mi-power-bank-20000mah_22475/",
+     "br": {
+      "preco": 126.05,
+      "titulo": "Carregador Portatil Power Bank 20000mah - Gold",
+      "link": "https://www.zoom.com.br/lead?oid=1484515172",
+      "economia": -0.01
+     }
     },
     {
      "titulo": "Carregador Xiaomi Super Slim Magnetic Power Bank WPB0507S 5000mAh",
@@ -3231,7 +3273,13 @@
      "lojas": [
       "Prime Shop"
      ],
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Mochila+Xiaomi+Mi+Casual+Daypack+ZJB4148GL+%26%238211%3B+Laranja"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Mochila+Xiaomi+Mi+Casual+Daypack+ZJB4148GL+%26%238211%3B+Laranja",
+     "br": {
+      "preco": 89.99,
+      "titulo": "Mochila Xiaomi Mi Casual Daypack ZJB4148GL - Laranja",
+      "link": "https://www.zoom.com.br/lead?oid=1577708115",
+      "economia": 0.43
+     }
     },
     {
      "titulo": "Mochila Xiaomi Casual Daypack Azul Escuro – ZJB4144GL – 20380",
