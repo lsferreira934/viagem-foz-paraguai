@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T14:00+00:00",
+ "atualizado": "2026-12-25T15:00+00:00",
  "rodada": 164,
  "dolar": 5.09,
  "categorias": [
@@ -69,7 +69,7 @@
      "brl": 2825,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+11%C2%AA+Gera%C3%A7%C3%A3o+2025+256GB+11%22",
      "br": {
-      "preco": 6614.44,
+      "preco": 6613.15,
       "titulo": "iPad 11ª Geração Apple A16 256GB 11\" iPadOS 18",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-11-geracao-256gb-6-gb-11-ipados-12-mp-filma-em-4k",
       "economia": 0.57
@@ -160,7 +160,7 @@
      "brl": 3716,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Apple+iPad+11%C2%AA+Gera%C3%A7%C3%A3o+2025+256GB+11%22+5G",
      "br": {
-      "preco": 6614.44,
+      "preco": 6613.15,
       "titulo": "iPad 11ª Geração Apple A16 256GB 11\" iPadOS 18",
       "link": "https://www.zoom.com.br/tablet-ipad/tablet-apple-ipad-11-geracao-256gb-6-gb-11-ipados-12-mp-filma-em-4k",
       "economia": 0.44
@@ -700,8 +700,8 @@
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-a7-dual-chip-64gb-4g-global_70376/",
      "br": {
       "preco": 800.0,
-      "titulo": "Smartphone Xiaomi Redmi A5 Global 64GB 3GB RAM Dual SIM Tela 6.88 Azul",
-      "link": "https://www.zoom.com.br/lead?oid=1486148931",
+      "titulo": "Smartphone Redmi A5 Global 64GB 3GB RAM Dual SIM Tela 6.88 Dourado - X",
+      "link": "https://www.zoom.com.br/lead?oid=1486143361",
       "economia": 0.35
      }
     },
@@ -742,7 +742,13 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-realme-note-60x-rmx3938-dual-chip-128gb-4g_60003/"
+     "link": "https://www.comprasparaguai.com.br/celular-realme-note-60x-rmx3938-dual-chip-128gb-4g_60003/",
+     "br": {
+      "preco": 1030.0,
+      "titulo": "Smartphone Realme Note 60x RMX3938 4GB de RAM/ 128GB/Bateria de 5000mAh e tela de 6,74\" 90Hz HD/Midnight Black (Preto)",
+      "link": "https://www.zoom.com.br/lead?oid=1503391616",
+      "economia": 0.43
+     }
     },
     {
      "titulo": "Xiaomi Redmi A7 Pro Dual Chip 128GB 4G Global",
@@ -893,7 +899,7 @@
      "br": {
       "preco": 1140.0,
       "titulo": "Smartphone Celular Infinix Smart 20 4G 128GB de Armazenamento 4GB de R",
-      "link": "https://www.zoom.com.br/lead?oid=1583773846",
+      "link": "https://www.zoom.com.br/lead?oid=1583771399",
       "economia": 0.4
      }
     },
@@ -1957,7 +1963,13 @@
       "Super Games"
      ],
      "brl": 183,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Haylou+Solar+5"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Haylou+Solar+5",
+     "br": {
+      "preco": 448.2,
+      "titulo": "Smartwatch Xiaomi Haylou Solar 5 Amoled NFC A Prova Dagua Lançamento, ",
+      "link": "https://www.zoom.com.br/lead?oid=1503944529",
+      "economia": 0.59
+     }
     },
     {
      "titulo": "Xiaomi Redmi Watch 2 Lite M2109W1",
@@ -2141,10 +2153,10 @@
      "brl": 422,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Bip+6+A2435",
      "br": {
-      "preco": 1159.99,
-      "titulo": "Smartwatch Xiaomi Amazfit Bip 6 A2435 - Stone",
-      "link": "https://www.zoom.com.br/lead?oid=1582068448",
-      "economia": 0.64
+      "preco": 897.99,
+      "titulo": "Relógio Inteligente Smartwatch Amazfit Bip 6 A2435 tela AMOLED 1,97, G",
+      "link": "https://www.zoom.com.br/lead?oid=1585492135",
+      "economia": 0.53
      }
     },
     {
