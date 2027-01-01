@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T19:00+00:00",
+ "atualizado": "2027-01-01T20:00+00:00",
  "rodada": 164,
  "dolar": 5.09,
  "categorias": [
@@ -899,7 +899,7 @@
      "br": {
       "preco": 1140.0,
       "titulo": "Smartphone Celular Infinix Smart 20 4G 128GB de Armazenamento 4GB de R",
-      "link": "https://www.zoom.com.br/lead?oid=1583773846",
+      "link": "https://www.zoom.com.br/lead?oid=1583771399",
       "economia": 0.4
      }
     },
@@ -1104,10 +1104,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-c100i-rmx5377-dual-chip-256gb-4g_68502/",
      "br": {
-      "preco": 1581.29,
-      "titulo": "Smartphone Celular Realme C100i, Armazenamento de 256GB, 4GB RAM, 4G, ",
-      "link": "https://www.zoom.com.br/lead?oid=1583772139",
-      "economia": 0.46
+      "preco": 1614.99,
+      "titulo": "Celular Realme C100i 5G RMX5377 256GB 4GB DE RAM Dual SIM NFC Tela 6.8",
+      "link": "https://www.zoom.com.br/lead?oid=1583772119",
+      "economia": 0.47
      }
     },
     {
@@ -1338,13 +1338,7 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a17-sm-a175f-dual-chip-256gb-4g_64284/",
-     "br": {
-      "preco": 1421.86,
-      "titulo": "Smartphone Samsung Galaxy A17 - Tela 6.7 FHD+, 128GB, 4GB RAM, Dual Chip - Preto - SM-A175F/DS",
-      "link": "https://www.zoom.com.br/lead?oid=1572908870",
-      "economia": 0.32
-     }
+     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a17-sm-a175f-dual-chip-256gb-4g_64284/"
     },
     {
      "titulo": "Samsung Galaxy A17 SM-A176B Dual Chip 256GB 5G",
@@ -2231,10 +2225,10 @@
      "brl": 585,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Watch+2+M2320W1",
      "br": {
-      "preco": 1569.99,
-      "titulo": "Smartwatch Xiaomi Watch 2 M2320W1 - Preto",
-      "link": "https://www.zoom.com.br/lead?oid=1582605363",
-      "economia": 0.63
+      "preco": 1079.91,
+      "titulo": "Xiaomi Watch 2 M2320W1 Global Black Wear OS 32GB",
+      "link": "https://www.zoom.com.br/lead?oid=1578788361",
+      "economia": 0.46
      }
     },
     {
@@ -2277,7 +2271,13 @@
       "Visãovip"
      ],
      "brl": 636,
-     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+GTR+3+Pro+A2040"
+     "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+GTR+3+Pro+A2040",
+     "br": {
+      "preco": 879.91,
+      "titulo": "Smartwatch Amazfit GTR 3 Pro A2040 Infinite Black GPS Original - Xiaom",
+      "link": "https://www.zoom.com.br/lead?oid=1576605087",
+      "economia": 0.28
+     }
     },
     {
      "titulo": "Xiaomi Watch S5 M2530W1",
