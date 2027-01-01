@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T07:00+00:00",
+ "atualizado": "2027-01-01T08:00+00:00",
  "rodada": 164,
  "dolar": 5.09,
  "categorias": [
@@ -804,9 +804,9 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-redmi-a5-dual-chip-128gb-4g-global_59371/",
      "br": {
-      "preco": 1052.99,
-      "titulo": "DESCONTINUADO Smartphone Xiaomi Redmi A5 128GB, 4GB RAM, 4G, Dual SIM,",
-      "link": "https://www.zoom.com.br/lead?oid=1581077991",
+      "preco": 1046.32,
+      "titulo": "Celular Xiaomi Redmi A5 128GB 4 GB",
+      "link": "https://www.zoom.com.br/celular/celular-xiaomi-redmi-a5-128gb-4-gb",
       "economia": 0.42
      }
     },
@@ -975,10 +975,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-xiaomi-poco-c81-pro-dual-chip-256gb-4g-global_68496/",
      "br": {
-      "preco": 1361.69,
-      "titulo": "Smartphone Celular POCO C81 Pro 256GB, 4GB RAM, Tela LCD 6,88 polegada",
-      "link": "https://www.zoom.com.br/lead?oid=1584649421",
-      "economia": 0.44
+      "preco": 1248.61,
+      "titulo": "Celular Xiaomi POCO C81 Pro 256GB 4GB RAM Selfie 8MP Versão Global Tel",
+      "link": "https://www.zoom.com.br/lead?oid=1583771516",
+      "economia": 0.39
      }
     },
     {
@@ -1044,10 +1044,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-p4-lite-rmx5377-dual-chip-256gb-4g_68500/",
      "br": {
-      "preco": 1599.99,
+      "preco": 1519.99,
       "titulo": "celular Realme P4 Lite RMX5377 256GB 8GB RAM, cor titanium, Dual Sim, ",
       "link": "https://www.zoom.com.br/lead?oid=1580090362",
-      "economia": 0.5
+      "economia": 0.48
      }
     },
     {
@@ -1104,10 +1104,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-c100i-rmx5377-dual-chip-256gb-4g_68502/",
      "br": {
-      "preco": 1655.09,
-      "titulo": "Smartphone Celular Realme C100i, Armazenamento de 256GB, 4GB RAM, Tela",
-      "link": "https://www.zoom.com.br/lead?oid=1573482322",
-      "economia": 0.48
+      "preco": 1581.29,
+      "titulo": "Smartphone Celular Realme C100i, Armazenamento de 256GB, 4GB RAM, 4G, ",
+      "link": "https://www.zoom.com.br/lead?oid=1583772139",
+      "economia": 0.46
      }
     },
     {
@@ -1128,10 +1128,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/celular-realme-c100x-rmx5366-dual-chip-128gb-4g_68523/",
      "br": {
-      "preco": 1449.99,
+      "preco": 1377.49,
       "titulo": "Celular realme C100x RMX5366 NFC Dual SIM de 128GB 12GB RAM de 6.8 50M",
       "link": "https://www.zoom.com.br/lead?oid=1583771989",
-      "economia": 0.39
+      "economia": 0.36
      }
     },
     {
@@ -1338,7 +1338,13 @@
      "lojas": [
       "a partir de, várias lojas"
      ],
-     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a17-sm-a175f-dual-chip-256gb-4g_64284/"
+     "link": "https://www.comprasparaguai.com.br/celular-samsung-galaxy-a17-sm-a175f-dual-chip-256gb-4g_64284/",
+     "br": {
+      "preco": 1421.86,
+      "titulo": "Smartphone Samsung Galaxy A17 - Tela 6.7 FHD+, 128GB, 4GB RAM, Dual Chip - Preto - SM-A175F/DS",
+      "link": "https://www.zoom.com.br/lead?oid=1572908870",
+      "economia": 0.32
+     }
     },
     {
      "titulo": "Samsung Galaxy A17 SM-A176B Dual Chip 256GB 5G",
@@ -2111,7 +2117,7 @@
      "brl": 382,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Amazfit+Bip+Max+A2568",
      "br": {
-      "preco": 898.2,
+      "preco": 878.24,
       "titulo": "Amazfit Bip Bip Max A2568 2.07 Amoled Mapas 5atm",
       "link": "https://www.zoom.com.br/lead?oid=1585206034",
       "economia": 0.57
@@ -2195,10 +2201,10 @@
      "brl": 534,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Huawei+Watch+Fit+4",
      "br": {
-      "preco": 800.87,
+      "preco": 704.77,
       "titulo": "Smartwatch Huawei Watch Fit Special Edition",
       "link": "https://www.zoom.com.br/smartwatch/smartwatch-huawei-watch-fit-special-edition-sta-b39-gps",
-      "economia": 0.33
+      "economia": 0.24
      }
     },
     {
@@ -2225,10 +2231,10 @@
      "brl": 585,
      "link": "https://www.comprasparaguai.com.br/busca/?q=Xiaomi+Watch+2+M2320W1",
      "br": {
-      "preco": 1079.91,
-      "titulo": "Xiaomi Watch 2 M2320W1 Global Black Wear OS 32GB",
-      "link": "https://www.zoom.com.br/lead?oid=1578788361",
-      "economia": 0.46
+      "preco": 1569.99,
+      "titulo": "Smartwatch Xiaomi Watch 2 M2320W1 - Preto",
+      "link": "https://www.zoom.com.br/lead?oid=1582605363",
+      "economia": 0.63
      }
     },
     {
@@ -3338,10 +3344,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/busca/?q=Mochila+Targus+Intellect+Essential+TSB966DI+para+Notebook+15",
      "br": {
-      "preco": 140.51,
+      "preco": 147.9,
       "titulo": "Mochila Notebook Targus Intellect Essential Preta 15,6pol Tbb565di-70",
       "link": "https://www.zoom.com.br/lead?oid=1563402699",
-      "economia": 0.33
+      "economia": 0.36
      }
     },
     {
@@ -3458,10 +3464,10 @@
      ],
      "link": "https://www.comprasparaguai.com.br/busca/?q=Mochila+Targus+City+TSB89004LP+para+Notebook+15.6%22",
      "br": {
-      "preco": 149.89,
+      "preco": 183.9,
       "titulo": "Mochila Targus City 15.6 Para Escritorio - TSB89004",
       "link": "https://www.zoom.com.br/lead?oid=877110135",
-      "economia": 0.15
+      "economia": 0.31
      }
     },
     {
